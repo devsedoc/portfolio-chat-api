@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-chat-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small Gemini proxy for the chat assistant on devsedoc.github.io",
+  "scripts": {
+    "dev": "node --env-file=.env dev-server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
