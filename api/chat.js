@@ -182,7 +182,7 @@ async function askGemini(contents) {
 }
 
 const FALLBACK_REPLY =
-  "I couldn't come up with an answer to that. Try asking another way, or email Devang at devangsharma200623@gmail.com.";
+  "I couldn't come up with an answer to that. Try asking another way, or email Devang at devaangsharmaa@gmail.com.";
 
 async function handler(req, res) {
   const origin = req.headers.origin;

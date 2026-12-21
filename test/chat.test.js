@@ -233,7 +233,7 @@ test("an empty Gemini answer falls back to the email suggestion", async () => {
   const res = fakeRes();
   await handler(fakeReq({ body: ask() }), res);
   assert.equal(res.statusCode, 200);
-  assert.match(res.json().reply, /devangsharma200623@gmail\.com/);
+  assert.match(res.json().reply, /devaangsharmaa@gmail\.com/);
 });
 
 test("one visitor is rate limited, others are not", async () => {
@@ -256,6 +256,6 @@ test("one visitor is rate limited, others are not", async () => {
 test("the system prompt keeps the phone number and any AI vendor branding out", () => {
   const prompt = buildSystemPrompt();
   assert.ok(!/70375|\+91/.test(prompt), "no phone number");
-  assert.ok(/devangsharma200623@gmail\.com/.test(prompt));
+  assert.ok(/devaangsharmaa@gmail\.com/.test(prompt));
   assert.ok(/Learnloop/.test(prompt) && /Skycast/.test(prompt) && /DevDetective/.test(prompt));
 });
